@@ -1,0 +1,66 @@
+=====================================
+IDOC TO X12 MAPPER PROJECT
+=====================================
+Location: C:\Users\Uday\idoc-to-x12-mapper
+
+STATUS: COMPLETE AND READY TO USE!
+
+Created Files (16 total):
+✓ pom.xml - Maven configuration
+✓ README.md - Main documentation  
+✓ .gitignore - Git ignore rules
+✓ IdocToX12Mapper.java - Main mapper class
+✓ IdocDocument.java - Root IDOC model
+✓ EdiDC40.java - Communication segment
+✓ E1edk01.java - Document header
+✓ E1edk03.java - Date segments
+✓ E1edk04.java - Vendor info
+✓ E1edka1.java - Customer info
+✓ E1edp01.java - Line items
+✓ E1edp19.java - Item identifiers
+✓ E1edpt1.java - Item text
+✓ sample-idoc.xml - Sample input file
+✓ logback.xml - Logging configuration
+
+PROJECT STRUCTURE:
+idoc-to-x12-mapper/
+├── pom.xml
+├── README.md
+├── .gitignore
+├── src/main/java/com/example/idocmapper/
+│   ├── IdocToX12Mapper.java
+│   └── model/
+│       ├── IdocDocument.java
+│       ├── EdiDC40.java
+│       ├── E1edk01.java
+│       ├── E1edk03.java
+│       ├── E1edk04.java
+│       ├── E1edka1.java
+│       ├── E1edp01.java
+│       ├── E1edp19.java
+│       └── E1edpt1.java
+├── src/main/resources/
+│   ├── sample-idoc.xml
+│   └── logback.xml
+└── output/
+
+HOW TO USE:
+1. Navigate to: C:\Users\Uday\idoc-to-x12-mapper
+2. Build: mvn clean install
+3. Run: mvn exec:java
+
+The mapper will:
+- Read src/main/resources/sample-idoc.xml
+- Convert to EDI X12 format
+- Write to output/sample-output.x12
+
+FEATURES:
+- Complete IDOC to X12 850 conversion
+- Sample IDOC file included
+- Proper Maven structure
+- Jackson XML parsing
+- Logging configured
+- Ready to use!
+
+=====================================
+

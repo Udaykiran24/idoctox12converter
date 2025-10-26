@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<IDOC BEGIN="1">
+    <EDI_DC40 SEGMENT="1">
+        <TABNAM>EDI_DC40</TABNAM>
+        <MESTYP>ORDERS05</MESTYP>
+        <DOCREL>740</DOCREL>
+        <IDOCTYP>ORDERS05</IDOCTYP>
+        <SNDPOR>MYCLIENT_001</SNDPOR>
+        <SNDPRT>LS</SNDPRT>
+        <SNDPFC>LS</SNDPFC>
+        <SNDPRN>MYCLIENT</SNDPRN>
+        <RCVPOR>VENDOR_001</RCVPOR>
+        <RCVPRT>VN</RCVPRT>
+        <RCVPFC>VN</RCVPFC>
+        <RCVPRN>VENDOR_COMPANY</RCVPRN>
+        <CREDAT>20240101</CREDAT>
+        <CRETIM>120000</CRETIM>
+        <REFINT>2024000001</REFINT>
+        <IDOCNUMBER>0000000000020199</IDOCNUMBER>
+        <IDOCREL>740</IDOCREL>
+    </EDI_DC40>
+    <E1EDK01 SEGMENT="1">
+        <CURCY>USD</CURCY>
+        <HWAER>USD</HWAER>
+        <BELNR>4500012345</BELNR>
+        <BSTKD>PO-2024-001</BSTKD>
+        <E1EDK03 SEGMENT="1">
+            <IDDAT>012</IDDAT>
+            <DATUM>20240101</DATUM>
+        </E1EDK03>
+        <E1EDK04 SEGMENT="1">
+            <PARVW>WE</PARVW>
+            <PARTN>VENDOR001</PARTN>
+            <NAME1>Vendor Company Inc</NAME1>
+            <ORT01>New York</ORT01>
+            <PSTLZ>10001</PSTLZ>
+            <STRAS>123 Business St</STRAS>
+            <LAND1>US</LAND1>
+        </E1EDK04>
+    </E1EDK01>
+    <E1EDKA1 SEGMENT="1">
+        <PARVW>AG</PARVW>
+        <PARTN>CUST001</PARTN>
+        <NAME1>Customer Corporation</NAME1>
+        <ORT01>Chicago</ORT01>
+        <PSTLZ>60601</PSTLZ>
+        <STRAS>456 Market Ave</STRAS>
+        <LAND1>US</LAND1>
+        <KNUMA>CUST001</KNUMA>
+    </E1EDKA1>
+    <E1EDP01 SEGMENT="1">
+        <POSEX>000010</POSEX>
+        <MENGE>10</MENGE>
+        <MENEE>EA</MENEE>
+        <NETWR>1000.00</NETWR>
+        <KDMAT>PART-001</KDMAT>
+        <MATNR>MAT-001</MATNR>
+        <E1EDP19 SEGMENT="1">
+            <QUALF>001</QUALF>
+            <IDTNR>MAT-001</IDTNR>
+            <IDTNR_EXTERNAL>PART-001</IDTNR_EXTERNAL>
+        </E1EDP19>
+        <E1EDPT1 SEGMENT="1">
+            <TDID>Z001</TDID>
+            <TEXT>Sample Product 1</TEXT>
+        </E1EDPT1>
+    </E1EDP01>
+    <E1EDP01 SEGMENT="1">
+        <POSEX>000020</POSEX>
+        <MENGE>5</MENGE>
+        <MENEE>EA</MENEE>
+        <NETWR>750.00</NETWR>
+        <KDMAT>PART-002</KDMAT>
+        <MATNR>MAT-002</MATNR>
+        <E1EDP19 SEGMENT="1">
+            <QUALF>001</QUALF>
+            <IDTNR>MAT-002</IDTNR>
+            <IDTNR_EXTERNAL>PART-002</IDTNR_EXTERNAL>
+        </E1EDP19>
+        <E1EDPT1 SEGMENT="1">
+            <TDID>Z001</TDID>
+            <TEXT>Sample Product 2</TEXT>
+        </E1EDPT1>
+    </E1EDP01>
+</IDOC>
+
